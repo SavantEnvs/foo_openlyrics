@@ -1,0 +1,5 @@
+Just some
+plain lyrics
+with crlf
+
+and blank lines

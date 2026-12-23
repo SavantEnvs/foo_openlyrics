@@ -1,0 +1,9 @@
+project: savantenvs/foo_openlyrics
+target: fuzz_string_split
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_string_split/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_string_split
+    libfuzzer: true
+    timeout: 5

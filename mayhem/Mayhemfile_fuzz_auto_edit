@@ -1,0 +1,9 @@
+project: savantenvs/foo_openlyrics
+target: fuzz_auto_edit
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_auto_edit/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_auto_edit
+    libfuzzer: true
+    timeout: 5

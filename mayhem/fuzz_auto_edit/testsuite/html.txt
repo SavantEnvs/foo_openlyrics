@@ -1,0 +1,8 @@
+Tom &amp; Jerry &quot;hi&quot; &#39;x&#39;  double  space
+
+
+
+BLANK   LINES
+[0:1.5]bad stamp
+[00:01:50]odd
+   padded   
